@@ -1,0 +1,15 @@
+feature,importance
+numeric__tool_wear_percent,0.31266602649889047
+numeric__vibration_mm_s,0.28218949951576777
+numeric__spindle_load_percent,0.12754890539747726
+numeric__temperature_c,0.11207787271945266
+numeric__feed_rate_mm_min,0.037573765008282994
+numeric__cutting_depth_mm,0.03490918474211079
+numeric__spindle_speed_rpm,0.03018790857647381
+numeric__coolant_flow_l_min,0.029703079156059076
+categorical__material_Titanium,0.009040829484538333
+categorical__material_Aluminium,0.008766330344169257
+categorical__machine_id_CNC-01,0.005029817277700336
+categorical__material_Steel,0.0037106317034925397
+categorical__machine_id_CNC-02,0.0033533680478316404
+categorical__machine_id_CNC-03,0.0032427815277530758
